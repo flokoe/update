@@ -1,21 +1,21 @@
 channel: v1.35
-version: v1.35.11+k0s.0
+version: v1.35.12+k0s.0
 downloadURLs:
 - arch: amd64
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-v1.35.11%2Bk0s.0-amd64
-  k0sSha256: edbdb9d2afa87e3eadc459272e01a0f68f0a39b5156f5844cd00acbf8db331f2
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-airgap-bundle-v1.35.11%2Bk0s.0-amd64
-  airgapSha256: 08142bb611bcb3b8cb31378ff8439f6eb250a3b607c83c2e79ac2e3544ee6264
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-v1.35.12%2Bk0s.0-amd64
+  k0sSha256: e2c01975a7bdab9920612fbe682c4ffb43dbee1137a1c19cb254a13a3571526d
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-airgap-bundle-v1.35.12%2Bk0s.0-amd64
+  airgapSha256: 284c9e28e42aa532fcef254ae8fb6b543115b1800aa448fe920fab2bf6b6d513
 - arch: arm64
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-v1.35.11%2Bk0s.0-arm64
-  k0sSha256: 0100a90488cba4d222bbba0609daf06fcf0fe471afa7b565adab7e09742d998b
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-airgap-bundle-v1.35.11%2Bk0s.0-arm64
-  airgapSha256: c46608a72f2db07f23226458359a9384620fd402fffd7c6a84a4c80234fa1e29
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-v1.35.12%2Bk0s.0-arm64
+  k0sSha256: 7c75989eed9177df4698414c7d129af45ddb4b34cb4785fe3b4ee819c70c7b3f
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-airgap-bundle-v1.35.12%2Bk0s.0-arm64
+  airgapSha256: e8499a51af147c0774f6565afa3c33be2f6e3147729ddd31c25c69d04deb6499
 - arch: arm
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-v1.35.11%2Bk0s.0-arm
-  k0sSha256: 0660b775eda98ccce1c231711789f23b0fe494734bc1557474ba1cca0ae920ab
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.11%2Bk0s.0/k0s-airgap-bundle-v1.35.11%2Bk0s.0-arm
-  airgapSha256: 231266647cf645d8eb1e31fa242e9519be1474b848100b034972abf76c24f3c0
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-v1.35.12%2Bk0s.0-arm
+  k0sSha256: b6756bd6565182c8f540706bf528fd1bdf839d9a0e1ecaf0bddcd55ea785a09d
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.35.12%2Bk0s.0/k0s-airgap-bundle-v1.35.12%2Bk0s.0-arm
+  airgapSha256: aa9233aaf702bfb621644dd747043fe3e5002c67506a9976f39268ca7b14fe68

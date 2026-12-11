@@ -1,21 +1,21 @@
 channel: v1.36
-version: v1.36.7+k0s.0
+version: v1.36.8+k0s.0
 downloadURLs:
 - arch: amd64
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-v1.36.7%2Bk0s.0-amd64
-  k0sSha256: b122352302b2f8eb2b2bab54dda501ed163a2e08ea37316dca37d3a564607580
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-airgap-bundle-v1.36.7%2Bk0s.0-linux-amd64.tar
-  airgapSha256: 4f19e69dbf4215c454d351148ee54409374552d777ebaa98187957b770cbcffb
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-v1.36.8%2Bk0s.0-amd64
+  k0sSha256: 041774d77736910f151240ecfb66ddfe0606ddf438f0daecb2f64dd0cc78bbd3
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-airgap-bundle-v1.36.8%2Bk0s.0-linux-amd64.tar
+  airgapSha256: 8d6da785832ccde79db3a066e34c2853a32f780f3ae33ecb46124acef1e19a5b
 - arch: arm64
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-v1.36.7%2Bk0s.0-arm64
-  k0sSha256: ff61a52a76c5251347773e22ea26fa52f49fb0f9005019e9cc69147c01d8632a
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-airgap-bundle-v1.36.7%2Bk0s.0-linux-arm64.tar
-  airgapSha256: d305b174333483858ed57b99d1c3f35a706e4d8b27c8a9a9d81e92bd4be8767a
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-v1.36.8%2Bk0s.0-arm64
+  k0sSha256: 724694792a963e7695c7bbb0b2d8da343d3ea4a36aa150a22aa394169a4c4526
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-airgap-bundle-v1.36.8%2Bk0s.0-linux-arm64.tar
+  airgapSha256: 9ece5eda89178adbc479fe2ecbf823c97a1c3847320e261f435b6c63573dd303
 - arch: arm
   os: linux
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-v1.36.7%2Bk0s.0-arm
-  k0sSha256: e4b3c5854cfacdd270b187d6b1a1033fd37306c6fbfba79ae23bc98c0070737b
-  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-airgap-bundle-v1.36.7%2Bk0s.0-linux-arm.tar
-  airgapSha256: 3692e8be34ef17e660e68618623ade6ccb42a31108a39290e6d4cc89783c50e2
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-v1.36.8%2Bk0s.0-arm
+  k0sSha256: 5b3abfbee9e56b3ba558fff9c873d16b72ca10d45e0cecbef006b5ceba240608
+  airgapBundle: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-airgap-bundle-v1.36.8%2Bk0s.0-linux-arm.tar
+  airgapSha256: 736e8daf7cfc665582033c91859c61c32732021d053a9be38995173d78f435bc
